@@ -1,0 +1,157 @@
+/* 移动端特定样式 */
+
+/* 基础布局调整 */
+body {
+    font-size: 14px;
+}
+
+/* 侧边栏调整 */
+.sidebar {
+    width: 80%;
+    max-width: 280px;
+}
+
+/* 顶部栏调整 */
+.top-bar {
+    padding: 0 15px;
+    height: 56px;
+}
+
+.search-bar {
+    max-width: none;
+    margin: 0 10px;
+}
+
+.user-profile span {
+    display: none;
+}
+
+/* 内容区域调整 */
+.content {
+    padding: 15px;
+}
+
+.welcome-section h2 {
+    font-size: 1.5rem;
+}
+
+/* 功能卡片调整 */
+.feature-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-icon {
+    font-size: 2rem;
+}
+
+/* 活动列表调整 */
+.activity-item {
+    padding: 8px 0;
+}
+
+.activity-icon {
+    width: 35px;
+    height: 35px;
+}
+
+/* 底部导航调整 */
+.mobile-nav {
+    height: 60px;
+}
+
+/* 模态框调整 */
+.modal-content {
+    width: 95%;
+    max-height: 80vh;
+}
+
+.modal-header {
+    padding: 12px 15px;
+}
+
+.modal-body {
+    padding: 15px;
+}
+
+.modal-footer {
+    padding: 12px 15px;
+}
+
+.upload-area {
+    padding: 25px 15px;
+}
+
+/* 触摸优化 */
+.btn {
+    padding: 12px 20px;
+    min-height: 44px; /* 确保触摸目标足够大 */
+}
+
+.nav-menu a {
+    padding: 14px 20px;
+}
+
+/* 安卓特定优化 */
+input, button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* 滚动优化 */
+.modal-body, .file-list {
+    -webkit-overflow-scrolling: touch;
+}
+
+/* 适配刘海屏 */
+.top-bar {
+    padding-top: env(safe-area-inset-top);
+}
+
+.mobile-nav {
+    padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* 横屏模式优化 */
+@media (orientation: landscape) {
+    .feature-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .mobile-nav {
+        height: 50px;
+    }
+    
+    .mobile-nav a i {
+        font-size: 1rem;
+        margin-bottom: 2px;
+    }
+    
+    .mobile-nav a:nth-child(3) i {
+        font-size: 1.5rem;
+        top: -10px;
+    }
+}
+
+/* 移动端个人密钥样式 */
+@media (max-width: 768px) {
+    .personal-key {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        font-size: 10px;
+        opacity: 0.6;
+    }
+    
+    .certificate {
+        padding: 35px 25px;
+        max-width: 95%;
+        border-width: 6px;
+    }
+}
